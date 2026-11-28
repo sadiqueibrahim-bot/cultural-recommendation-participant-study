@@ -4,3 +4,4 @@ numpy==2.4.6
 scikit-learn==1.6.1
 joblib==1.6.0
 pyarrow==23.0.1
+supabase>=2.0.0,<3.0.0

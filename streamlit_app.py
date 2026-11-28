@@ -1,10 +1,10 @@
-# Purpose: Streamlit Cloud entry point for the participant app.
-import runpy
 from pathlib import Path
+import runpy
 
-app_path = Path(__file__).resolve().parent / "app.py"
+APP_DIR = Path(__file__).resolve().parent
+APP_FILE = APP_DIR / "app.py"
 
-if not app_path.is_file():
-    raise FileNotFoundError(f"Application file not found: {app_path}")
+if not APP_FILE.is_file():
+    raise FileNotFoundError(f"Application file not found: {APP_FILE}")
 
-runpy.run_path(str(app_path), run_name="__main__")
+runpy.run_path(str(APP_FILE), run_name="__main__")

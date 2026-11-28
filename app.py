@@ -777,11 +777,20 @@ if selected_page == "Cultural Product Discovery":
         "It does not verify a product's origin or cultural authenticity."
     )
 
+    import uuid
+
     st.divider()
     st.markdown("### Participant feedback")
 
     if "participant_feedback_records" not in st.session_state:
         st.session_state["participant_feedback_records"] = []
+
+    # Stable anonymous identifiers for this app session.
+    if "participant_session_id" not in st.session_state:
+        st.session_state["participant_session_id"] = str(uuid.uuid4())
+
+    if "participant_id" not in st.session_state:
+        st.session_state["participant_id"] = "P_" + uuid.uuid4().hex[:12].upper()
 
     with st.form("participant_feedback_form"):
         usefulness = st.selectbox(
@@ -806,77 +815,112 @@ if selected_page == "Cultural Product Discovery":
         feedback_submitted = st.form_submit_button("Submit feedback")
 
     if feedback_submitted:
-        submitted_at = datetime.now(timezone.utc).isoformat()
-        participant_id = st.session_state.setdefault(
-            "participant_id",
-            "P_" + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S"),
-        )
+        if not st.session_state.get("participant_consent_given", False):
+            st.error("Consent has not been confirmed. Feedback was not submitted.")
+        else:
+            submitted_at = datetime.now(timezone.utc).isoformat()
+            participant_id = st.session_state["participant_id"]
+            session_id = st.session_state["participant_session_id"]
 
-        # Save the existing overall feedback.
-        st.session_state["participant_feedback_records"].append(
-            {
+            overall_feedback = {
                 "record_type": "overall_feedback",
                 "submitted_at_utc": submitted_at,
                 "participant_id": participant_id,
                 "query_product_id": str(selected_id),
                 "selected_product_title": str(participant_product["title"]),
-                "recommendation_usefulness": usefulness,
-                "cultural_relevance": cultural_relevance,
+                "recommendation_usefulness": int(usefulness),
+                "cultural_relevance": int(cultural_relevance),
                 "comment": feedback_comment.strip(),
             }
-        )
 
-        # Save one judgement row for every rated recommendation.
-        product_judgements = []
+            # Preserve the existing individual product-rating fields.
+            product_judgements = []
 
-        for model_name, recommendation_frame in [
-            ("Baseline", participant_baseline),
-            ("Cultural", participant_cultural),
-        ]:
-            for rank_position, (_, recommended_item) in enumerate(
-                recommendation_frame.iterrows(),
-                start=1,
-            ):
-                recommended_id = str(recommended_item["parent_asin"])
+            for model_name, recommendation_frame in [
+                ("Baseline", participant_baseline),
+                ("Cultural", participant_cultural),
+            ]:
+                for rank_position, (_, recommended_item) in enumerate(
+                    recommendation_frame.iterrows(),
+                    start=1,
+                ):
+                    recommended_id = str(recommended_item["parent_asin"])
 
-                rating_key = (
-                    f"participant_relevance_{model_name.lower()}_"
-                    f"{selected_id}_{recommended_id}"
+                    rating_key = (
+                        f"participant_relevance_{model_name.lower()}_"
+                        f"{selected_id}_{recommended_id}"
+                    )
+
+                    relevance_rating = st.session_state.get(rating_key)
+
+                    if relevance_rating is None:
+                        continue
+
+                    product_judgements.append(
+                        {
+                            "record_type": "product_judgement",
+                            "submitted_at_utc": submitted_at,
+                            "participant_id": participant_id,
+                            "query_product_id": str(selected_id),
+                            "query_product_title": str(participant_product["title"]),
+                            "recommendation_model": model_name,
+                            "recommended_product_id": recommended_id,
+                            "recommended_product_title": str(
+                                recommended_item.get("title", "")
+                            ),
+                            "rank_position": int(rank_position),
+                            "relevance_rating": int(relevance_rating),
+                            "recommendation_usefulness": "",
+                            "cultural_relevance": "",
+                            "comment": "",
+                        }
+                    )
+
+            feedback_payload = {
+                "overall_feedback": overall_feedback,
+                "product_judgements": product_judgements,
+            }
+
+            try:
+                supabase_url = st.secrets["SUPABASE_URL"]
+                supabase_secret_key = st.secrets["SUPABASE_SECRET_KEY"]
+
+                from supabase import create_client
+
+                supabase_client = create_client(
+                    supabase_url,
+                    supabase_secret_key,
                 )
 
-                relevance_rating = st.session_state.get(rating_key)
-
-                if relevance_rating is None:
-                    continue
-
-                product_judgements.append(
+                supabase_client.table("participant_feedback").insert(
                     {
-                        "record_type": "product_judgement",
-                        "submitted_at_utc": submitted_at,
-                        "participant_id": participant_id,
-                        "query_product_id": str(selected_id),
-                        "query_product_title": str(participant_product["title"]),
-                        "recommendation_model": model_name,
-                        "recommended_product_id": recommended_id,
-                        "recommended_product_title": str(
-                            recommended_item.get("title", "")
-                        ),
-                        "rank_position": rank_position,
-                        "relevance_rating": int(relevance_rating),
-                        "recommendation_usefulness": "",
-                        "cultural_relevance": "",
-                        "comment": "",
+                        "session_id": session_id,
+                        "feedback_data": feedback_payload,
+                        "consent_given": True,
+                        "consent_version": "participant-information-v1",
                     }
+                ).execute()
+
+                # Keep a session CSV copy only after database insertion succeeds.
+                st.session_state["participant_feedback_records"].append(
+                    overall_feedback
+                )
+                st.session_state["participant_feedback_records"].extend(
+                    product_judgements
                 )
 
-        st.session_state["participant_feedback_records"].extend(
-            product_judgements
-        )
+                st.success(
+                    "Your feedback has been submitted successfully. "
+                    f"{len(product_judgements)} individual product judgements "
+                    "were included."
+                )
 
-        st.success(
-            f"Feedback saved: {len(product_judgements)} "
-            "individual product judgements recorded."
-        )
+            except Exception as exc:
+                st.error(
+                    "Your feedback could not be saved to the research database. "
+                    "It has not been recorded. Please try again later."
+                )
+                st.caption(f"Technical detail: {type(exc).__name__}")
 
     feedback_records = st.session_state["participant_feedback_records"]
 
@@ -884,15 +928,15 @@ if selected_page == "Cultural Product Discovery":
         feedback_csv = pd.DataFrame(feedback_records).to_csv(index=False)
 
         st.download_button(
-            "Download session feedback (CSV)",
+            "Download session feedback copy (CSV)",
             data=feedback_csv,
-            file_name="cultural_recommender_participant_feedback.csv",
+            file_name="cultural_recommender_participant_feedback_session_copy.csv",
             mime="text/csv",
         )
 
     st.caption(
-        "Feedback is held in this app session. Download the CSV before "
-        "the session ends; it is not stored permanently by this prototype."
+        "The CSV download is a copy of successful submissions made in this "
+        "browser session. The central research record is stored separately."
     )
 
     st.stop()
