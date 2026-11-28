@@ -1,0 +1,53 @@
+{
+  "prototype_name": "Cultural Product Recommendation Prototype",
+  "model_name": "Hybrid_10pct_family",
+  "created_utc": "2026-10-21T20:03:37.521832+00:00",
+  "status": "Prototype artefacts prepared; app not yet implemented",
+  "data_source": "Amazon Product Review Dataset (2023 version)",
+  "eligible_product_counts": {
+    "training": 25958,
+    "validation": 5563,
+    "test": 5625
+  },
+  "eligibility_rule": "At least two non-null values across the six refined cultural fields",
+  "cultural_fields": [
+    "country_of_origin_clean",
+    "cultural_region_clean",
+    "ethnic_group_clean",
+    "cultural_category_clean",
+    "traditional_significance_v3",
+    "festival_relevance_v3"
+  ],
+  "cultural_field_weights": {
+    "country_of_origin_clean": 1.5,
+    "cultural_region_clean": 1.5,
+    "ethnic_group_clean": 1.2,
+    "cultural_category_clean": 1.5,
+    "traditional_significance_v3": 0.5,
+    "festival_relevance_v3": 0.5
+  },
+  "ranking_weights": {
+    "cultural_similarity": 0.63,
+    "title_similarity": 0.27,
+    "family_match": 0.1
+  },
+  "candidate_generation": {
+    "cultural_candidates": 10,
+    "additional_family_candidates_max": 10,
+    "recommendations_per_query": 5
+  },
+  "family_taxonomy": "extract_primary_product_families_v3_5; heuristic title-based labels",
+  "artefacts": {
+    "catalogue": {
+      "filename": "eligible_training_catalogue.parquet",
+      "bytes": 5965976
+    },
+    "model_bundle": {
+      "filename": "hybrid_model_bundle.joblib",
+      "bytes": 25339288
+    }
+  },
+  "evaluation_reference": "../Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_test_metrics.json",
+  "reconstruction_notice": "Vectorizers and feature matrices were rebuilt from the documented configuration. The original fitted runtime objects were unavailable. Do not assume exact reproduction of the reported evaluation metrics until the reconstructed model is independently evaluated.",
+  "separation_notice": "This prototype is separate from Saved_Progress/H17_Streamlit_App and Saved_Progress/H17_Streamlit_Prototype."
+}

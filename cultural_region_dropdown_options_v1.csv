@@ -1,0 +1,25 @@
+display_order,cultural_region,source_label_count,product_count,limited_catalogue,mapping_status,origin_claim
+1,Africa,99,236,False,provisional; human review required,Not verified; cultural-geographical association only
+2,Caribbean,142,504,False,provisional; human review required,Not verified; cultural-geographical association only
+3,Central Africa,2,2,True,provisional; human review required,Not verified; cultural-geographical association only
+4,Central America,20,72,False,provisional; human review required,Not verified; cultural-geographical association only
+5,Central Asia,5,5,True,provisional; human review required,Not verified; cultural-geographical association only
+6,East Africa,49,184,False,provisional; human review required,Not verified; cultural-geographical association only
+7,East Asia,305,2166,False,provisional; human review required,Not verified; cultural-geographical association only
+8,Eastern Europe,16,27,False,provisional; human review required,Not verified; cultural-geographical association only
+9,Europe,42,61,False,provisional; human review required,Not verified; cultural-geographical association only
+10,Latin America,52,99,False,provisional; human review required,Not verified; cultural-geographical association only
+11,Melanesia,1,1,True,provisional; human review required,Not verified; cultural-geographical association only
+12,Middle East,73,212,False,provisional; human review required,Not verified; cultural-geographical association only
+13,North Africa,103,328,False,provisional; human review required,Not verified; cultural-geographical association only
+14,North America,59,184,False,provisional; human review required,Not verified; cultural-geographical association only
+15,Northern Europe,8,15,True,provisional; human review required,Not verified; cultural-geographical association only
+16,Oceania,9,15,True,provisional; human review required,Not verified; cultural-geographical association only
+17,Polynesia,9,19,True,provisional; human review required,Not verified; cultural-geographical association only
+18,South America,70,197,False,provisional; human review required,Not verified; cultural-geographical association only
+19,South Asia,441,2376,False,provisional; human review required,Not verified; cultural-geographical association only
+20,Southeast Asia,196,1434,False,provisional; human review required,Not verified; cultural-geographical association only
+21,Southern Africa,24,131,False,provisional; human review required,Not verified; cultural-geographical association only
+22,Southern Europe,27,82,False,provisional; human review required,Not verified; cultural-geographical association only
+23,West Africa,54,277,False,provisional; human review required,Not verified; cultural-geographical association only
+24,Western Europe,23,67,False,provisional; human review required,Not verified; cultural-geographical association only
