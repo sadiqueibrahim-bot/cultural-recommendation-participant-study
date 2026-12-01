@@ -1,0 +1,3833 @@
+{
+    "report_title": "Cultural Recommendation System Verification",
+    "verification_timestamp_utc": "2026-11-30T15:11:31.854034+00:00",
+    "project_root": "/content/drive/MyDrive/Cultural Recommendation Project",
+    "deployment_root": "/content/drive/MyDrive/Cultural Recommendation Project/Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128",
+    "application_file": "/content/drive/MyDrive/Cultural Recommendation Project/Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+    "application_exists": true,
+    "consent_version": "v2",
+    "cell_2_artefact_discovery": {
+        "total_files_found": 116,
+        "files": [
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/h19_correction3_raw_to_feature_relationships.csv",
+                "size_bytes": 1
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/h19_correction3_upstream_feature_provenance_manifest.json",
+                "size_bytes": 1210
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction2_manifest.json",
+                "size_bytes": 1491
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction3_feature_formula_recovery.csv",
+                "size_bytes": 76266
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction3_feature_formula_recovery_manifest.json",
+                "size_bytes": 2266
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_manifest.json",
+                "size_bytes": 2416
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_original_feature_implementation_recovery.csv",
+                "size_bytes": 265
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_historical_feature_cardinality.csv",
+                "size_bytes": 686
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_manifest.json",
+                "size_bytes": 1301
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_manifest_feature_context.csv",
+                "size_bytes": 100338
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a3_manifest.json",
+                "size_bytes": 933
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a4_manifest.json",
+                "size_bytes": 2190
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a5_manifest.json",
+                "size_bytes": 3325
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a6_manifest.json",
+                "size_bytes": 3879
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_recovery_manifest.json",
+                "size_bytes": 1563
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_recovery_status.csv",
+                "size_bytes": 1205
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_source_hits.csv",
+                "size_bytes": 3422763
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_multi_feature_blocks.csv",
+                "size_bytes": 97811
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4b_manifest.json",
+                "size_bytes": 800
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction_feature_discovery.csv",
+                "size_bytes": 407
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_correction_feature_discovery_manifest.json",
+                "size_bytes": 1225
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h17_streamlit_prototype_manifest.json",
+                "size_bytes": 1661
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h18_product_level_catalogue.parquet",
+                "size_bytes": 1600241
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h18_product_level_validation_manifest.json",
+                "size_bytes": 1712
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction10_manifest.json",
+                "size_bytes": 580
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction11_manifest.json",
+                "size_bytes": 1237
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction12a_manifest.json",
+                "size_bytes": 654
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction1_feature_provenance_audit.csv",
+                "size_bytes": 1140
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction1_manifest.json",
+                "size_bytes": 1341
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction2_upstream_feature_evidence.csv",
+                "size_bytes": 1
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction2_upstream_feature_recovery.csv",
+                "size_bytes": 1003
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_correction2_upstream_feature_recovery_manifest.json",
+                "size_bytes": 1569
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_feature_reconstruction_audit.csv",
+                "size_bytes": 1217
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_feature_reconstruction_manifest.json",
+                "size_bytes": 1119
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h19_reconstructed_product_catalogue.parquet",
+                "size_bytes": 1560352
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h20_2_user_product_similarity_manifest.json",
+                "size_bytes": 1191
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "size_bytes": 33161
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h20_raw_product_representation_manifest.json",
+                "size_bytes": 718
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_h20_upstream_authoritative_source_manifest.json",
+                "size_bytes": 969
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_m3_2_h9_feature_provenance_audit.csv",
+                "size_bytes": 4184
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_m3_7_final_h9_feature_provenance_decision.csv",
+                "size_bytes": 5486
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_m4_3_1_tfidf_cosine_audit.csv",
+                "size_bytes": 443
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_m4_3_1_tfidf_product_matrix.npz",
+                "size_bytes": 79515669
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_m4_3_1_tfidf_vectorizer.json",
+                "size_bytes": 291
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/phase_m4_3_2_knn_manifest.json",
+                "size_bytes": 1868
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_App/prototype_product_catalogue.parquet",
+                "size_bytes": 1508031
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_Prototype/data/recommendation_features_50k.parquet",
+                "size_bytes": 270061599
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_Prototype/models/m4_3_1_tfidf_deployment_config.json",
+                "size_bytes": 480
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_Prototype/models/m4_3_1_tfidf_idf.npy",
+                "size_bytes": 3464880
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_Prototype/models/m4_3_1_tfidf_vocabulary.json",
+                "size_bytes": 21793574
+            },
+            {
+                "path": "Saved_Progress/H17_Streamlit_Prototype/models/phase_m4_3_1_tfidf_product_matrix.npz",
+                "size_bytes": 79515669
+            },
+            {
+                "path": "Saved_Progress/H19_correction4_upstream_formula_manifest.json",
+                "size_bytes": 1535
+            },
+            {
+                "path": "Saved_Progress/H19_correction5_manifest.json",
+                "size_bytes": 698
+            },
+            {
+                "path": "Saved_Progress/cultural_recommendation_features_50k.csv",
+                "size_bytes": 238014916
+            },
+            {
+                "path": "Saved_Progress/cultural_recommendation_features_50k.parquet",
+                "size_bytes": 102214387
+            },
+            {
+                "path": "Saved_Progress/cultural_recommendation_features_50k_calibrated.csv",
+                "size_bytes": 245628004
+            },
+            {
+                "path": "Saved_Progress/cultural_recommendation_features_50k_calibrated.parquet",
+                "size_bytes": 102511848
+            },
+            {
+                "path": "Saved_Progress/ml_split_manifest_50k.csv",
+                "size_bytes": 880018
+            },
+            {
+                "path": "Saved_Progress/original_feature_engineering_forensic_candidates.txt",
+                "size_bytes": 0
+            },
+            {
+                "path": "Saved_Progress/original_feature_provenance_106col_forensic_report.txt",
+                "size_bytes": 4416
+            },
+            {
+                "path": "Saved_Progress/phase_h10_corrected_hybrid_manifest.json",
+                "size_bytes": 1296
+            },
+            {
+                "path": "Saved_Progress/phase_h11_hybrid_evaluation_manifest.json",
+                "size_bytes": 943
+            },
+            {
+                "path": "Saved_Progress/phase_h12_independent_target_audit_manifest.json",
+                "size_bytes": 1194
+            },
+            {
+                "path": "Saved_Progress/phase_h13_independent_evaluation_framework_manifest.json",
+                "size_bytes": 1722
+            },
+            {
+                "path": "Saved_Progress/phase_h14_independent_observed_preference_manifest.json",
+                "size_bytes": 1210
+            },
+            {
+                "path": "Saved_Progress/phase_h15_baseline_vs_proposed_manifest.json",
+                "size_bytes": 2386
+            },
+            {
+                "path": "Saved_Progress/phase_h16_prototype_preparation_manifest.json",
+                "size_bytes": 2641
+            },
+            {
+                "path": "Saved_Progress/phase_h1_split_manifest.json",
+                "size_bytes": 927
+            },
+            {
+                "path": "Saved_Progress/phase_h2_target_manifest.json",
+                "size_bytes": 654
+            },
+            {
+                "path": "Saved_Progress/phase_h3_model_manifest.json",
+                "size_bytes": 1013
+            },
+            {
+                "path": "Saved_Progress/phase_h3_random_forest_feature_importance.csv",
+                "size_bytes": 668
+            },
+            {
+                "path": "Saved_Progress/phase_h4_model_manifest.json",
+                "size_bytes": 1768
+            },
+            {
+                "path": "Saved_Progress/phase_h5_knn_cultural_manifest.json",
+                "size_bytes": 1151
+            },
+            {
+                "path": "Saved_Progress/phase_h5_model_manifest.json",
+                "size_bytes": 1739
+            },
+            {
+                "path": "Saved_Progress/phase_h6_hybrid_manifest.json",
+                "size_bytes": 1170
+            },
+            {
+                "path": "Saved_Progress/phase_h6_hybrid_model_manifest.json",
+                "size_bytes": 1261
+            },
+            {
+                "path": "Saved_Progress/phase_h7_comparison_manifest.json",
+                "size_bytes": 1587
+            },
+            {
+                "path": "Saved_Progress/phase_h7_diagnostic_feature_dependency.csv",
+                "size_bytes": 2133
+            },
+            {
+                "path": "Saved_Progress/phase_h8_target_leakage_feature_audit.csv",
+                "size_bytes": 1726
+            },
+            {
+                "path": "Saved_Progress/phase_h8_target_leakage_manifest.json",
+                "size_bytes": 1326
+            },
+            {
+                "path": "Saved_Progress/phase_h9_diagnostic_circularity_manifest.json",
+                "size_bytes": 1458
+            },
+            {
+                "path": "Saved_Progress/phase_h9_diagnostic_feature_importance.csv",
+                "size_bytes": 2997
+            },
+            {
+                "path": "Saved_Progress/phase_h9_diagnostic_pseudotarget_feature_audit.csv",
+                "size_bytes": 2017
+            },
+            {
+                "path": "Saved_Progress/phase_h9_leakage_safe_supervised_manifest.json",
+                "size_bytes": 1043
+            },
+            {
+                "path": "Saved_Progress/recommendation_features_50k.csv",
+                "size_bytes": 555782694
+            },
+            {
+                "path": "Saved_Progress/recommendation_features_50k.parquet",
+                "size_bytes": 270061599
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/cultural_region_dropdown_options_v1.csv",
+                "size_bytes": 2878
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/cultural_region_product_mapping_v1.csv",
+                "size_bytes": 3820228
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/eligible_training_catalogue.parquet",
+                "size_bytes": 5965976
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/hybrid_model_bundle.joblib",
+                "size_bytes": 25339288
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "size_bytes": 2042
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/provisional_product_taxonomy_v11.csv",
+                "size_bytes": 3519929
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/eligible_training_catalogue.parquet",
+                "size_bytes": 5965976
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/hybrid_model_bundle.joblib",
+                "size_bytes": 25339288
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/prototype_manifest.json",
+                "size_bytes": 2042
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/provisional_product_taxonomy_v11.csv",
+                "size_bytes": 3519929
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/cultural_region_dropdown_options_v1.csv",
+                "size_bytes": 2878
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/cultural_region_product_mapping_v1.csv",
+                "size_bytes": 3820228
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/eligible_training_catalogue.parquet",
+                "size_bytes": 5965976
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/hybrid_model_bundle.joblib",
+                "size_bytes": 25339288
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/prototype_manifest.json",
+                "size_bytes": 2042
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/provisional_product_taxonomy_v11.csv",
+                "size_bytes": 3519929
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/cultural_region_dropdown_options_v1.csv",
+                "size_bytes": 2878
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/cultural_region_product_mapping_v1.csv",
+                "size_bytes": 3820228
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/eligible_training_catalogue.parquet",
+                "size_bytes": 5965976
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/hybrid_model_bundle.joblib",
+                "size_bytes": 25339288
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/prototype_manifest.json",
+                "size_bytes": 2042
+            },
+            {
+                "path": "Streamlit_Cultural_Recommendation_Prototype/provisional_product_taxonomy_v11.csv",
+                "size_bytes": 3519929
+            },
+            {
+                "path": "cultural_region_dropdown_options_v1.csv",
+                "size_bytes": 2878
+            },
+            {
+                "path": "cultural_region_mapping_v1.csv",
+                "size_bytes": 2285144
+            },
+            {
+                "path": "cultural_region_mapping_v2_review.csv",
+                "size_bytes": 2838112
+            },
+            {
+                "path": "cultural_region_mapping_v3_review.csv",
+                "size_bytes": 3319985
+            },
+            {
+                "path": "cultural_region_mapping_v4_review.csv",
+                "size_bytes": 2917782
+            },
+            {
+                "path": "cultural_region_mapping_v5_review.csv",
+                "size_bytes": 3452673
+            },
+            {
+                "path": "cultural_region_product_mapping_v1.csv",
+                "size_bytes": 3820228
+            },
+            {
+                "path": "provisional_product_taxonomy_v11.csv",
+                "size_bytes": 3519929
+            }
+        ]
+    },
+    "cell_3_integrity_verification": {
+        "total_files_processed": 116,
+        "successful_hashes": 116,
+        "failed_hashes": 0,
+        "files": [
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/h19_correction3_raw_to_feature_relationships.csv",
+                "size_MB": 0.0,
+                "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/h19_correction3_upstream_feature_provenance_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "7cff1f84b8f747d8cd69fe99d0808df512ebb179cc357202393e85926ef0ee1c",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction2_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "f3ad2430af52adb4961d80567d211c549b0ae6a7b6b6ee015aa13868cf5bb0a0",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction3_feature_formula_recovery.csv",
+                "size_MB": 0.073,
+                "sha256": "dc79d776b07ca06685b578ff1312faca143408e67d4c4ca1b37922ac4f49945c",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction3_feature_formula_recovery_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "ff73d1a5df274ba820cce2fa6e0970ab3f85ec9387b7c34980d4ece6785cfe35",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "8acc04d9d4ffb1ef97ee5fdf10be5ea24f071a176b81b0718eb848c6b39e7217",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_original_feature_implementation_recovery.csv",
+                "size_MB": 0.0,
+                "sha256": "6c25539e9aae42c9322b2fb9d2fa5926109a9793efc5800654df0b644ad84b99",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_historical_feature_cardinality.csv",
+                "size_MB": 0.001,
+                "sha256": "b883a21646567949f155d1f6550651f43b041a0b508f5c911d393b21a299768b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "638fdb3fbf932dc8bea347353240c04d4fe45095315512ecf69c8a1ff9f2911b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_manifest_feature_context.csv",
+                "size_MB": 0.096,
+                "sha256": "315afc9f5b2ab49340cf0ef9567530dd22d56538a1c0770c7721ddca3a36053b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a3_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "789a163d1a2e9ed15152c1cf95e1075d353ff01f0c4fa2d5ec991220f836ecd4",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a4_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "df00597cdbd16263a6dc333974a749b63f29504ff0edea449fee07b1e668b5f9",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a5_manifest.json",
+                "size_MB": 0.003,
+                "sha256": "df9aa443955edeb64d8ba4f3733b86831dc5028ecef69915140af6665c6fde77",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a6_manifest.json",
+                "size_MB": 0.004,
+                "sha256": "21a72441938d09b0dcb522822919975ed9d99ab2a8c0ab756282e53f49df6bb0",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_recovery_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "4edb11ada43a59f315063068f47b6ac5ec541b14d2797e89d42ec6a9af9a48fb",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_recovery_status.csv",
+                "size_MB": 0.001,
+                "sha256": "1eac49e386cd9f600e85601d4260b26a16aa9ba45130e6051d6daebe45caca2c",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_source_hits.csv",
+                "size_MB": 3.264,
+                "sha256": "f4de2de9eaa13024097e6f1890b61e3c8e74672180a442046b8f5b0728dbdd44",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_multi_feature_blocks.csv",
+                "size_MB": 0.093,
+                "sha256": "ac65e1d3730078f023fae9d3b226e561b6042a62cae87d930e7f8a83ea5aa0c6",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4b_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "f74e4e9316fb54bc0e2e7435d2540f8e16bee0114bb32a9c40ecd3290defc833",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction_feature_discovery.csv",
+                "size_MB": 0.0,
+                "sha256": "b7dac23152a3180be7bdf88667744df95275b412f7580482b095ee6e268b63f8",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction_feature_discovery_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "dd51264174f3f89fcbdfb7d0e9ff03a865354a0a40d5c2811316afd98326ec5b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_streamlit_prototype_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "ebf7143be9f94a5d0784f49d6ede926e390d21bc0b262235d2141c9c3053af43",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h18_product_level_catalogue.parquet",
+                "size_MB": 1.526,
+                "sha256": "2cc7308747fc5ab862fbce64983d7470c8156ab485613a687477da86f4851136",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h18_product_level_validation_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "2036c7ae67de29b16fa988feaaa9b5c6641d584425377ce3677e776931ff81d0",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction10_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "320a3cc256c2051ec189abb59cc54553d825eefec7b8447f9ee8c69ac9edeeb9",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction11_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "cf64a343f9ad072a1671e34d60c230c1af4b69ab7460673fac9983583b016d5d",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction12a_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "bf3d01a03617096b5397f1517b3221f5f5c374bf08f27f252bff86d126c35f07",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction1_feature_provenance_audit.csv",
+                "size_MB": 0.001,
+                "sha256": "df71a1afb35fda25649a4ddd2e7f8f7b79c3cfbf951ee8965c505ddfbdf36722",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction1_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "db28d189b4749655874de9faf4306bd5a98b1f40fbbd76aa4019b7e9f8385889",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction2_upstream_feature_evidence.csv",
+                "size_MB": 0.0,
+                "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction2_upstream_feature_recovery.csv",
+                "size_MB": 0.001,
+                "sha256": "fe99d36a89dbfa193c4a5f09b211e7ba0afcf1e696d312764e1fb237a4fdbd4f",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction2_upstream_feature_recovery_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "da93f0320d72a139df545c92bb13d359f10fd46195c1a5e627f45c9160007fb5",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_feature_reconstruction_audit.csv",
+                "size_MB": 0.001,
+                "sha256": "8679c78dc67c727d89187a5bb1937c5dcc03f631a5255d7ab8a5e28fccb925a8",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_feature_reconstruction_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "d9d9bc85086c687f6a363df722398f53c728f25bef450af1b36a228dade33d0c",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_reconstructed_product_catalogue.parquet",
+                "size_MB": 1.488,
+                "sha256": "a3c114cc343e096922664b1d3f3c29cce8c1d069aa6091401d05762dc7e1243b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_2_user_product_similarity_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "8447a8057aff135cd6c326ac244ec66241ba727a95ac94c4e0259c13f50c3075",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "size_MB": 0.032,
+                "sha256": "739d83881dc5992cc619ced205f74b86ca683409ccd6e798d8efd8561c6a0610",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_raw_product_representation_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "ff8a8ff8084907183354f16d679f63e5e20dabb84d17850fb20495f45679e28f",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_upstream_authoritative_source_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "c8e1b1ceb203a6077cb455b0e9066fe624f611abf07886256eade1f931bbc46f",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m3_2_h9_feature_provenance_audit.csv",
+                "size_MB": 0.004,
+                "sha256": "0feb7b3d1784af0f277dfbe6be66fd27be4743d6e17fd27c8578a9daa36b4140",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m3_7_final_h9_feature_provenance_decision.csv",
+                "size_MB": 0.005,
+                "sha256": "5c25d70ac78f72909211a3519626e30d9e397b4309d92630288b8ac08fd7f94d",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_1_tfidf_cosine_audit.csv",
+                "size_MB": 0.0,
+                "sha256": "d0d0f7cab656c21fa9a89cbc23669f9d4a264fc2053b2656a595f2c6bc0c76f6",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_1_tfidf_product_matrix.npz",
+                "size_MB": 75.832,
+                "sha256": "b2bab008fd5da6aecb50e592b9cb08a3d095d9a353b12488d1e19f22f19bec02",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_1_tfidf_vectorizer.json",
+                "size_MB": 0.0,
+                "sha256": "60e39ea03b40c332fc9760e1d001da64a59003f184943fa4f600ee06cf3b70cd",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_2_knn_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "c3eadec852e87daee0977e8d32c04a6dab3f257b29c6be9d5e57fe8ccd4e2c54",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/prototype_product_catalogue.parquet",
+                "size_MB": 1.438,
+                "sha256": "848554865edf562384cb10ebf8d94c5fa631b22c0f062b3303d4449c1cd66989",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/data/recommendation_features_50k.parquet",
+                "size_MB": 257.551,
+                "sha256": "d14d6e698ec51d46bc9e8456b71a7f88441a0a7df666e826d60bf208744d821f",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/m4_3_1_tfidf_deployment_config.json",
+                "size_MB": 0.0,
+                "sha256": "a0393db97caa1bca1b8d0fcccf80c993dea76ae72c94978706058810a7cecd71",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/m4_3_1_tfidf_idf.npy",
+                "size_MB": 3.304,
+                "sha256": "cea7b45bd49072510f26d8a11b6b241418a6fa34ad476df0be8312872db84be0",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/m4_3_1_tfidf_vocabulary.json",
+                "size_MB": 20.784,
+                "sha256": "284fecb15f88f94e3ab57142b62bb113eb4d0d00b80c967a084abdbf119bb86d",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/phase_m4_3_1_tfidf_product_matrix.npz",
+                "size_MB": 75.832,
+                "sha256": "b2bab008fd5da6aecb50e592b9cb08a3d095d9a353b12488d1e19f22f19bec02",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "fa39235ec9a93adb179bb7ef38a2be4feb469e7b83201242cbabd9955c58b53d",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "d35ea8d5286f8312747e146d0688fca6b6f0b91d1961ab0f1c42f49041d1befc",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/cultural_recommendation_features_50k.csv",
+                "size_MB": 226.989,
+                "sha256": "5a1b68f660ea17e75ef24b7192aeb99bdc88704d649fec267b61647ce795827d",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/cultural_recommendation_features_50k.parquet",
+                "size_MB": 97.479,
+                "sha256": "0a53b69d1e0c6c16f47d0ad1d9d883ca8cd09e7609e4caf5dd7f12cfa1acfe15",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/cultural_recommendation_features_50k_calibrated.csv",
+                "size_MB": 234.249,
+                "sha256": "2cbac3ef04f391045b9c7bdab7c75a9daa8a4442127a13f1acee2b76aa57a26e",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/cultural_recommendation_features_50k_calibrated.parquet",
+                "size_MB": 97.763,
+                "sha256": "887888a896feb2e4d82c5f6b2819ea709a622bbe0ca82ffd5a150a628b2b2bfc",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ml_split_manifest_50k.csv",
+                "size_MB": 0.839,
+                "sha256": "55befc7f37739c0e955636d6241f4843fd7ea17fd09b7b3dc12722beedc6ba49",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/original_feature_engineering_forensic_candidates.txt",
+                "size_MB": 0.0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/original_feature_provenance_106col_forensic_report.txt",
+                "size_MB": 0.004,
+                "sha256": "39e50dc9b8a735e2b90baf65f1f5211a6a41983832bd0e4f1a130ab87660e6e1",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h10_corrected_hybrid_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "54309742ca4d3f745dcf435448daa771c03bf45b88566a0e46ab5523b444063a",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h11_hybrid_evaluation_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "d9c5b8f56e4dce7a12b7871333d1b0f96772391b6d4259edc209f94b7c2eed7d",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h12_independent_target_audit_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "05f5146e778c8b0af7a8a00d4142ae34d61753cd1b3e628cccfa48c9e7e5d209",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h13_independent_evaluation_framework_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "f33e0770b60e9e9940bff3b0e56fc4f619c63318045a47f167f839a684d75cee",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h14_independent_observed_preference_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "bfe19313c9e99c381ab17617a76f340b4ede6296c6ba15c819e7b53fce5c0f9b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h15_baseline_vs_proposed_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "a16b2f94511d2c6f772fe47507d61419f9ef89ea303bea83394c8014348170fc",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h16_prototype_preparation_manifest.json",
+                "size_MB": 0.003,
+                "sha256": "71dd9fa6b0dcf8765c669a9579efb0258792784bb03a659e3f2ba9f003077962",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h1_split_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "c5fa22d5e2a0d9f72fb323013730455afcfcd32939ed7e76e599db3c84da84d2",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h2_target_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "519ab17754c766ca66de8afd0094de5dfd0a1f103bf8cedbc97bd115a6d83ead",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h3_model_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "b1a3fc6a27b625fdb81122a5c830fa2bd488a30b2d52651a48f98ddf25a25ab9",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h3_random_forest_feature_importance.csv",
+                "size_MB": 0.001,
+                "sha256": "46ad990ad4f5cdc41dad85a91b3a703c20eef77b1fa12dfdbf19367e4ba69484",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h4_model_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "61e1cef9d28df5eaefc8c2e483efcc66d625497fd1421f7ae6603d53009f25fa",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_knn_cultural_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "8ac399dcef8299841b013923ce4e4eb0f4cf84939ea2428914a97feb2e43dc84",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_model_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "f0190a3fa524e5f068a1faaa2fcb9192576aaf41d084353dd6c50579d3bf5a89",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h6_hybrid_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "09bf00edfa5e704bbd6d71d6ce36d592015dd21b2907e772441575da63f96633",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h6_hybrid_model_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "73546368feeab5aa0f04e96334b70eb0e25e11d3ca9e311cb8daf75db89f879c",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h7_comparison_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "742578c22ced008b02964611ab24fb134fb473f52436870189251b1e5e943209",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h7_diagnostic_feature_dependency.csv",
+                "size_MB": 0.002,
+                "sha256": "99021e9184966867d1dc1a742dd81c4c0cd734cdfdc139429954ee88d64920af",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h8_target_leakage_feature_audit.csv",
+                "size_MB": 0.002,
+                "sha256": "d6c82e6fdcce329e4e05f2f7ed65c0d2aa5a3848b69c0aadf32553ef2b902ae2",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h8_target_leakage_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "3b197d5b63b79ddb6d83957d04bb6c6106e0621c59ccd603213a3d964d6f6c2a",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h9_diagnostic_circularity_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "3efe4d2f6dcad21ea3d4c99a48728dc62baacb0e407a4d6169497badf8e795ce",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h9_diagnostic_feature_importance.csv",
+                "size_MB": 0.003,
+                "sha256": "2c99e222698451b5ce7401889b3dd5f0627ec386d4e5a62a0de3780cdcae2be4",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h9_diagnostic_pseudotarget_feature_audit.csv",
+                "size_MB": 0.002,
+                "sha256": "2778453e5a86c57c4c5941975463d5b093d22e0f46ca5cbf11d4887d3cbdc279",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h9_leakage_safe_supervised_manifest.json",
+                "size_MB": 0.001,
+                "sha256": "0a1558513a48a1c49e2493d325865be0de5f991306e3602a8a1a7cb3f41fe366",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/recommendation_features_50k.csv",
+                "size_MB": 530.036,
+                "sha256": "521f927f86c62db216f22dc8351f213882253a56102f54538195c8a5ec8cee6b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/recommendation_features_50k.parquet",
+                "size_MB": 257.551,
+                "sha256": "d14d6e698ec51d46bc9e8456b71a7f88441a0a7df666e826d60bf208744d821f",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/cultural_region_dropdown_options_v1.csv",
+                "size_MB": 0.003,
+                "sha256": "667c1d4b9cbb7b3c27c41be787c12411f6527684ef89419bb20dd23753f3e5e1",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/cultural_region_product_mapping_v1.csv",
+                "size_MB": 3.643,
+                "sha256": "606216d1ddd7ff2c75e387adfdf280bf4ce5297bba4de685ae74346eaaa9cb59",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/eligible_training_catalogue.parquet",
+                "size_MB": 5.69,
+                "sha256": "9854fb3173d99314a950fd74d275ab847cc2a6c73738de1f3c55d8bc420c43d7",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/hybrid_model_bundle.joblib",
+                "size_MB": 24.165,
+                "sha256": "24c757173b42e5151dd5793cf5e4289203d3a572ad2754080b4f0d5e2f604ea5",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "330f6bff42589efa8432d8d4b9129c6d43540f3967e81f305cbadb3e28471612",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/provisional_product_taxonomy_v11.csv",
+                "size_MB": 3.357,
+                "sha256": "28735f274709faf7f1574c37a07a8d056ef26299c5c97aa304fe8175809d09fd",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/eligible_training_catalogue.parquet",
+                "size_MB": 5.69,
+                "sha256": "9854fb3173d99314a950fd74d275ab847cc2a6c73738de1f3c55d8bc420c43d7",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/hybrid_model_bundle.joblib",
+                "size_MB": 24.165,
+                "sha256": "24c757173b42e5151dd5793cf5e4289203d3a572ad2754080b4f0d5e2f604ea5",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/prototype_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "330f6bff42589efa8432d8d4b9129c6d43540f3967e81f305cbadb3e28471612",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/provisional_product_taxonomy_v11.csv",
+                "size_MB": 3.357,
+                "sha256": "28735f274709faf7f1574c37a07a8d056ef26299c5c97aa304fe8175809d09fd",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/cultural_region_dropdown_options_v1.csv",
+                "size_MB": 0.003,
+                "sha256": "667c1d4b9cbb7b3c27c41be787c12411f6527684ef89419bb20dd23753f3e5e1",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/cultural_region_product_mapping_v1.csv",
+                "size_MB": 3.643,
+                "sha256": "606216d1ddd7ff2c75e387adfdf280bf4ce5297bba4de685ae74346eaaa9cb59",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/eligible_training_catalogue.parquet",
+                "size_MB": 5.69,
+                "sha256": "9854fb3173d99314a950fd74d275ab847cc2a6c73738de1f3c55d8bc420c43d7",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/hybrid_model_bundle.joblib",
+                "size_MB": 24.165,
+                "sha256": "24c757173b42e5151dd5793cf5e4289203d3a572ad2754080b4f0d5e2f604ea5",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/prototype_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "330f6bff42589efa8432d8d4b9129c6d43540f3967e81f305cbadb3e28471612",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/provisional_product_taxonomy_v11.csv",
+                "size_MB": 3.357,
+                "sha256": "28735f274709faf7f1574c37a07a8d056ef26299c5c97aa304fe8175809d09fd",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/cultural_region_dropdown_options_v1.csv",
+                "size_MB": 0.003,
+                "sha256": "667c1d4b9cbb7b3c27c41be787c12411f6527684ef89419bb20dd23753f3e5e1",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/cultural_region_product_mapping_v1.csv",
+                "size_MB": 3.643,
+                "sha256": "606216d1ddd7ff2c75e387adfdf280bf4ce5297bba4de685ae74346eaaa9cb59",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/eligible_training_catalogue.parquet",
+                "size_MB": 5.69,
+                "sha256": "9854fb3173d99314a950fd74d275ab847cc2a6c73738de1f3c55d8bc420c43d7",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/hybrid_model_bundle.joblib",
+                "size_MB": 24.165,
+                "sha256": "24c757173b42e5151dd5793cf5e4289203d3a572ad2754080b4f0d5e2f604ea5",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/prototype_manifest.json",
+                "size_MB": 0.002,
+                "sha256": "330f6bff42589efa8432d8d4b9129c6d43540f3967e81f305cbadb3e28471612",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/provisional_product_taxonomy_v11.csv",
+                "size_MB": 3.357,
+                "sha256": "28735f274709faf7f1574c37a07a8d056ef26299c5c97aa304fe8175809d09fd",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "cultural_region_dropdown_options_v1.csv",
+                "size_MB": 0.003,
+                "sha256": "667c1d4b9cbb7b3c27c41be787c12411f6527684ef89419bb20dd23753f3e5e1",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "cultural_region_mapping_v1.csv",
+                "size_MB": 2.179,
+                "sha256": "7bf3a7416f584a6fbb3e11ccfd10271d112fd2d4df1c4dce52215f920c3a3a25",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "cultural_region_mapping_v2_review.csv",
+                "size_MB": 2.707,
+                "sha256": "06b71b3319b195bc4466d2bc4fde985cc7becc8abb3c893c142b5197a1fabcd2",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "cultural_region_mapping_v3_review.csv",
+                "size_MB": 3.166,
+                "sha256": "dbdca7490ce63ff85fb129f4d0a7586cff33f87f51171186896067ca2995428d",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "cultural_region_mapping_v4_review.csv",
+                "size_MB": 2.783,
+                "sha256": "1bb6f5f2d3bbc29c93c049008ce7318293bd0babaeaf60ca2ce5073fb14dc04c",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "cultural_region_mapping_v5_review.csv",
+                "size_MB": 3.293,
+                "sha256": "691de348bf8e7c3feeeaf4120a94843a13b099efb3392f511a523ea5f169592b",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "cultural_region_product_mapping_v1.csv",
+                "size_MB": 3.643,
+                "sha256": "606216d1ddd7ff2c75e387adfdf280bf4ce5297bba4de685ae74346eaaa9cb59",
+                "status": "SUCCESS"
+            },
+            {
+                "file": "provisional_product_taxonomy_v11.csv",
+                "size_MB": 3.357,
+                "sha256": "28735f274709faf7f1574c37a07a8d056ef26299c5c97aa304fe8175809d09fd",
+                "status": "SUCCESS"
+            }
+        ]
+    },
+    "cell_4_configuration_verification": {
+        "total_matching_lines": 312,
+        "participant_deployment_matches": [
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "line": 3,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"model_name\": \"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "line": 30,
+                "matched_terms": "0.63, cultural_similarity",
+                "content": "\"cultural_similarity\": 0.63,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "line": 31,
+                "matched_terms": "0.27, title_similarity",
+                "content": "\"title_similarity\": 0.27,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 248,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 297,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 352,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 353,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 712,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family (63/27/10)\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1099,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1103,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1401,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"Cultural Similarity: {item['cultural_similarity']:.3f}  |  \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1402,
+                "matched_terms": "title_similarity",
+                "content": "f\"Title Similarity: {item['title_similarity']:.3f}\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 248,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 297,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 352,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 353,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 713,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family (63/27/10)\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1100,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1104,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1402,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"Cultural Similarity: {item['cultural_similarity']:.3f}  |  \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1403,
+                "matched_terms": "title_similarity",
+                "content": "f\"Title Similarity: {item['title_similarity']:.3f}\""
+            }
+        ],
+        "matches": [
+            {
+                "file": "Saved_Progress/phase_h2_target_manifest.json",
+                "line": 12,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": 0.5,"
+            },
+            {
+                "file": "Saved_Progress/phase_h3_model_manifest.json",
+                "line": 17,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h4_model_manifest.json",
+                "line": 13,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h5_cultural_affinity_weights.json",
+                "line": 3,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": 0.5,"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_model_manifest.json",
+                "line": 24,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": 0.5,"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_knn_cultural_manifest.json",
+                "line": 18,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": 0.3,"
+            },
+            {
+                "file": "Saved_Progress/phase_h8_target_leakage_manifest.json",
+                "line": 22,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h9_leakage_safe_supervised_manifest.json",
+                "line": 12,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h9_diagnostic_circularity_manifest.json",
+                "line": 7,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h10_corrected_hybrid_manifest.json",
+                "line": 9,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h10_corrected_hybrid_manifest.json",
+                "line": 30,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.3,"
+            },
+            {
+                "file": "Saved_Progress/phase_h11_hybrid_evaluation_manifest.json",
+                "line": 13,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.3,"
+            },
+            {
+                "file": "Saved_Progress/phase_h12_independent_target_audit_manifest.json",
+                "line": 6,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h12_independent_target_audit_manifest.json",
+                "line": 12,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h13_independent_evaluation_framework_manifest.json",
+                "line": 8,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h13_independent_evaluation_framework_manifest.json",
+                "line": 25,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": 0.5,"
+            },
+            {
+                "file": "Saved_Progress/phase_h13_independent_evaluation_framework_manifest.json",
+                "line": 31,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h14_independent_observed_preference_manifest.json",
+                "line": 14,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity_used\": false,"
+            },
+            {
+                "file": "Saved_Progress/phase_h15_baseline_vs_proposed_manifest.json",
+                "line": 14,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.3,"
+            },
+            {
+                "file": "Saved_Progress/phase_h16_prototype_preparation_manifest.json",
+                "line": 7,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/phase_h16_prototype_preparation_manifest.json",
+                "line": 25,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.3,"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 63,
+                "matched_terms": "0.10",
+                "content": "gate_eligible:cultural_signal_coverage | MAE=0.069466946667 | RMSE=0.107410660952 | MAX=0.440000000000 | CORR=0.9779737591212573 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 64,
+                "matched_terms": "0.10",
+                "content": "zero_if_ineligible:cultural_signal_coverage | MAE=0.069466946667 | RMSE=0.107410660952 | MAX=0.440000000000 | CORR=0.9779737591212573 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 74,
+                "matched_terms": "0.10",
+                "content": "weighted:0.70*evidence_score_normalized+0.30*signal_strength_normalized | MAE=0.075459853429 | RMSE=0.101717088509 | MAX=0.468000000000 | CORR=0.747209158025698 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 75,
+                "matched_terms": "0.10",
+                "content": "weighted:0.80*confidence_score+0.20*signal_strength_normalized | MAE=0.078549498000 | RMSE=0.107489832541 | MAX=0.325357142857 | CORR=0.7705959001422776 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 76,
+                "matched_terms": "0.10",
+                "content": "weighted:0.80*cultural_confidence+0.20*signal_strength_normalized | MAE=0.078549498000 | RMSE=0.107489832541 | MAX=0.325357142857 | CORR=0.7705959001422776 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 78,
+                "matched_terms": "0.10",
+                "content": "weighted:0.80*evidence_score_normalized+0.20*signal_strength_normalized | MAE=0.084146829238 | RMSE=0.103834372488 | MAX=0.492042857143 | CORR=0.7441345491594592 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 83,
+                "matched_terms": "0.10",
+                "content": "weighted:0.70*confidence_score+0.30*cultural_signal_coverage | MAE=0.088434254000 | RMSE=0.104645885072 | MAX=0.476000000000 | CORR=0.8771577792208671 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 84,
+                "matched_terms": "0.10",
+                "content": "weighted:0.70*cultural_confidence+0.30*cultural_signal_coverage | MAE=0.088434254000 | RMSE=0.104645885072 | MAX=0.476000000000 | CORR=0.8771577792208671 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 86,
+                "matched_terms": "0.10",
+                "content": "weighted:0.60*confidence_score+0.40*signal_strength_normalized | MAE=0.092157637429 | RMSE=0.109171347430 | MAX=0.312214285714 | CORR=0.8626905272807012 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction4_upstream_formula_recovery_report.txt",
+                "line": 87,
+                "matched_terms": "0.10",
+                "content": "weighted:0.60*cultural_confidence+0.40*signal_strength_normalized | MAE=0.092157637429 | RMSE=0.109171347430 | MAX=0.312214285714 | CORR=0.8626905272807012 | EXACT=0"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 62,
+                "matched_terms": "0.27",
+                "content": "cultural_signal_coverage 50000 0.273763 0.347427   0.861700     0.646226        False"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 98,
+                "matched_terms": "0.63",
+                "content": "evidence_reliability two_variable_linear         is_insufficient_evidence      cultural_signal_field_count      -0.637768       0.050498   0.591023 50000 0.048486 0.063631   0.306951     0.987638"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 99,
+                "matched_terms": "0.63",
+                "content": "evidence_reliability two_variable_linear         is_insufficient_evidence cultural_signal_count_calibrated      -0.637768       0.050498   0.591023 50000 0.048486 0.063631   0.306951     0.987638"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 100,
+                "matched_terms": "0.63",
+                "content": "evidence_reliability two_variable_linear         is_insufficient_evidence         cultural_signal_coverage      -0.637768       0.302985   0.591023 50000 0.048486 0.063631   0.306951     0.987638"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 101,
+                "matched_terms": "0.63",
+                "content": "evidence_reliability two_variable_linear cultural_recommendation_eligible         cultural_signal_coverage       0.637768       0.302985  -0.046745 50000 0.048486 0.063631   0.306951     0.987638"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 102,
+                "matched_terms": "0.63",
+                "content": "evidence_reliability two_variable_linear cultural_recommendation_eligible      cultural_signal_field_count       0.637768       0.050498  -0.046745 50000 0.048486 0.063631   0.306951     0.987638"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 103,
+                "matched_terms": "0.63",
+                "content": "evidence_reliability two_variable_linear cultural_recommendation_eligible cultural_signal_count_calibrated       0.637768       0.050498  -0.046745 50000 0.048486 0.063631   0.306951     0.987638"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 108,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear        evidence_score_normalized          confidence_score       0.502106       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 109,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear        evidence_score_normalized       cultural_confidence       0.502106       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 110,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear        evidence_score_normalized          model_confidence       0.502106       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 111,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear                   evidence_score          confidence_score       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 112,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear                   evidence_score       cultural_confidence       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 113,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear                   evidence_score          model_confidence       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 114,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear           evidence_score_numeric          confidence_score       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 115,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear           evidence_score_numeric       cultural_confidence       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 116,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear           evidence_score_numeric          model_confidence       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 117,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear             evidence_score_model          confidence_score       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 118,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear             evidence_score_model       cultural_confidence       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Saved_Progress/H19_correction5_complete_106_column_dependency_report.txt",
+                "line": 119,
+                "matched_terms": "0.10",
+                "content": "cultural_strength_score two_variable_linear             evidence_score_model          model_confidence       0.167369       0.417130  -0.105912 50000 0.024273 0.031647   0.160118     0.964700"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_test_metrics.json",
+                "line": 2,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"model\": \"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_test_metrics.json",
+                "line": 5,
+                "matched_terms": "0.63, cultural_weight",
+                "content": "\"cultural_weight\": 0.63,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_test_metrics.json",
+                "line": 6,
+                "matched_terms": "0.27, title_weight",
+                "content": "\"title_weight\": 0.27,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_test_metrics.json",
+                "line": 7,
+                "matched_terms": "family_weight",
+                "content": "\"family_weight\": 0.1,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_test_metrics.json",
+                "line": 8,
+                "matched_terms": "cultural_similarity",
+                "content": "\"mean_cultural_similarity\": 0.4975,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_test_metrics.json",
+                "line": 9,
+                "matched_terms": "title_similarity",
+                "content": "\"mean_title_similarity\": 0.2332,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_reproducibility_checkpoint.json",
+                "line": 39,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"name\": \"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_reproducibility_checkpoint.json",
+                "line": 40,
+                "matched_terms": "0.63, cultural_weight",
+                "content": "\"cultural_weight\": 0.63,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_reproducibility_checkpoint.json",
+                "line": 41,
+                "matched_terms": "0.27, title_weight",
+                "content": "\"title_weight\": 0.27,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_reproducibility_checkpoint.json",
+                "line": 42,
+                "matched_terms": "family_weight",
+                "content": "\"family_weight\": 0.1,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_reproducibility_checkpoint.json",
+                "line": 50,
+                "matched_terms": "cultural_similarity",
+                "content": "\"mean_cultural_similarity\": 0.4975,"
+            },
+            {
+                "file": "Final_Hybrid_Evaluation_16_Oct_2026/hybrid_10pct_reproducibility_checkpoint.json",
+                "line": 51,
+                "matched_terms": "title_similarity",
+                "content": "\"mean_title_similarity\": 0.2332,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/prototype_manifest.json",
+                "line": 3,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"model_name\": \"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/prototype_manifest.json",
+                "line": 30,
+                "matched_terms": "0.63, cultural_similarity",
+                "content": "\"cultural_similarity\": 0.63,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/prototype_manifest.json",
+                "line": 31,
+                "matched_terms": "0.27, title_similarity",
+                "content": "\"title_similarity\": 0.27,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261024_124543.py",
+                "line": 200,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261024_124543.py",
+                "line": 201,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261024_124543.py",
+                "line": 503,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261024_124543.py",
+                "line": 504,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261024_124543.py",
+                "line": 546,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261024_124543.py",
+                "line": 547,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_pre_exact_match_20261024_125449.py",
+                "line": 208,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_pre_exact_match_20261024_125449.py",
+                "line": 209,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_pre_exact_match_20261024_125449.py",
+                "line": 511,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_pre_exact_match_20261024_125449.py",
+                "line": 512,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_pre_exact_match_20261024_125449.py",
+                "line": 554,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_pre_exact_match_20261024_125449.py",
+                "line": 555,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_before_value_fix_20261024_131219.py",
+                "line": 206,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_before_value_fix_20261024_131219.py",
+                "line": 207,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_before_value_fix_20261024_131219.py",
+                "line": 509,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_before_value_fix_20261024_131219.py",
+                "line": 510,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_before_value_fix_20261024_131219.py",
+                "line": 552,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_before_value_fix_20261024_131219.py",
+                "line": 553,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_presync_20261024_131346.py",
+                "line": 217,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_presync_20261024_131346.py",
+                "line": 218,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_presync_20261024_131346.py",
+                "line": 520,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_presync_20261024_131346.py",
+                "line": 521,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_presync_20261024_131346.py",
+                "line": 563,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_presync_20261024_131346.py",
+                "line": 564,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_working_before_review_20261024_133010.py",
+                "line": 217,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_working_before_review_20261024_133010.py",
+                "line": 218,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_working_before_review_20261024_133010.py",
+                "line": 520,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_working_before_review_20261024_133010.py",
+                "line": 521,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_working_before_review_20261024_133010.py",
+                "line": 563,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_working_before_review_20261024_133010.py",
+                "line": 564,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261113_161449.py",
+                "line": 288,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261113_161449.py",
+                "line": 289,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261113_161449.py",
+                "line": 608,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261113_161449.py",
+                "line": 609,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261113_161449.py",
+                "line": 651,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working_backup_20261113_161449.py",
+                "line": 652,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working.py",
+                "line": 288,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working.py",
+                "line": 289,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working.py",
+                "line": 608,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working.py",
+                "line": 609,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working.py",
+                "line": 651,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_colab_working.py",
+                "line": 652,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 199,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 248,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 303,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 304,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 385,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 389,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 673,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_image_integration_20261113_163348.py",
+                "line": 674,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 238,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 287,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 342,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 343,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 429,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 433,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 722,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_compact_layout_20261113_203320.py",
+                "line": 723,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 238,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 287,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 342,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 343,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 439,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 443,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 741,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"Cultural: {item['cultural_similarity']:.3f}  |  \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_similarity_label_update_20261113_204805.py",
+                "line": 742,
+                "matched_terms": "title_similarity",
+                "content": "f\"Title: {item['title_similarity']:.3f}\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 238,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 287,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 342,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 343,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 439,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 443,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 741,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"Cultural Similarity: {item['cultural_similarity']:.3f}  |  \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app_before_metadata_label_cleanup_20261113_210551.py",
+                "line": 742,
+                "matched_terms": "title_similarity",
+                "content": "f\"Title Similarity: {item['title_similarity']:.3f}\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 248,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 297,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 352,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 353,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 713,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family (63/27/10)\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 1056,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 1060,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 1358,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"Cultural Similarity: {item['cultural_similarity']:.3f}  |  \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/app.py",
+                "line": 1359,
+                "matched_terms": "title_similarity",
+                "content": "f\"Title Similarity: {item['title_similarity']:.3f}\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/prototype_manifest.json",
+                "line": 3,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"model_name\": \"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/prototype_manifest.json",
+                "line": 30,
+                "matched_terms": "0.63, cultural_similarity",
+                "content": "\"cultural_similarity\": 0.63,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/prototype_manifest.json",
+                "line": 31,
+                "matched_terms": "0.27, title_similarity",
+                "content": "\"title_similarity\": 0.27,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_backup_20261024_125617.py",
+                "line": 187,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_backup_20261024_125617.py",
+                "line": 188,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_backup_20261024_125617.py",
+                "line": 490,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_backup_20261024_125617.py",
+                "line": 491,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_backup_20261024_125617.py",
+                "line": 533,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_backup_20261024_125617.py",
+                "line": 534,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_presync_20261024_131346.py",
+                "line": 206,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_presync_20261024_131346.py",
+                "line": 207,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_presync_20261024_131346.py",
+                "line": 509,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_presync_20261024_131346.py",
+                "line": 510,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_presync_20261024_131346.py",
+                "line": 552,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_presync_20261024_131346.py",
+                "line": 553,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_before_review_20261024_133010.py",
+                "line": 217,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_before_review_20261024_133010.py",
+                "line": 218,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_before_review_20261024_133010.py",
+                "line": 520,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_before_review_20261024_133010.py",
+                "line": 521,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_before_review_20261024_133010.py",
+                "line": 563,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app_deployment_before_review_20261024_133010.py",
+                "line": 564,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app.py",
+                "line": 288,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app.py",
+                "line": 289,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app.py",
+                "line": 608,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app.py",
+                "line": 609,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app.py",
+                "line": 651,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/app.py",
+                "line": 652,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "line": 3,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"model_name\": \"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "line": 30,
+                "matched_terms": "0.63, cultural_similarity",
+                "content": "\"cultural_similarity\": 0.63,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/prototype_manifest.json",
+                "line": 31,
+                "matched_terms": "0.27, title_similarity",
+                "content": "\"title_similarity\": 0.27,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 248,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 297,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 352,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 353,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 712,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family (63/27/10)\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1099,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1103,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1401,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"Cultural Similarity: {item['cultural_similarity']:.3f}  |  \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app.py",
+                "line": 1402,
+                "matched_terms": "title_similarity",
+                "content": "f\"Title Similarity: {item['title_similarity']:.3f}\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 248,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 297,
+                "matched_terms": "0.63, 0.27, 0.10",
+                "content": "weights = {\"cultural\": 0.63, \"title\": 0.27, \"family\": 0.10}"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 352,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 353,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 713,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "ranking_model=\"Hybrid_10pct_family (63/27/10)\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1100,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "[\"Baseline (70/30)\", \"Hybrid_10pct_family (63/27/10)\"],"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1104,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"Hybrid_10pct_family uses 63% cultural similarity, 27% title similarity \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1402,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"Cultural Similarity: {item['cultural_similarity']:.3f}  |  \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/app_before_supabase_disclosure_update.py",
+                "line": 1403,
+                "matched_terms": "title_similarity",
+                "content": "f\"Title Similarity: {item['title_similarity']:.3f}\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/app.py",
+                "line": 206,
+                "matched_terms": "cultural_similarity",
+                "content": "results[\"cultural_similarity\"] = cultural_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/app.py",
+                "line": 207,
+                "matched_terms": "title_similarity",
+                "content": "results[\"title_similarity\"] = title_scores[ranked_indices]"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/app.py",
+                "line": 509,
+                "matched_terms": "0.63",
+                "content": "\"Baseline hybrid weights remain cultural similarity 0.63, \""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/app.py",
+                "line": 510,
+                "matched_terms": "0.27, 0.10",
+                "content": "\"title similarity 0.27 and product-family match 0.10.\""
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/app.py",
+                "line": 552,
+                "matched_terms": "cultural_similarity",
+                "content": "score1.metric(\"Cultural similarity\", f\"{item['cultural_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/app.py",
+                "line": 553,
+                "matched_terms": "title_similarity",
+                "content": "score2.metric(\"Title similarity\", f\"{item['title_similarity']:.3f}\")"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/prototype_manifest.json",
+                "line": 3,
+                "matched_terms": "hybrid_10pct_family",
+                "content": "\"model_name\": \"Hybrid_10pct_family\","
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/prototype_manifest.json",
+                "line": 30,
+                "matched_terms": "0.63, cultural_similarity",
+                "content": "\"cultural_similarity\": 0.63,"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/prototype_manifest.json",
+                "line": 31,
+                "matched_terms": "0.27, title_similarity",
+                "content": "\"title_similarity\": 0.27,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_streamlit_prototype_manifest.json",
+                "line": 9,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.3,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_streamlit_prototype_manifest.json",
+                "line": 12,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction_feature_discovery_manifest.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction2_manifest.json",
+                "line": 6,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction3_feature_formula_recovery_manifest.json",
+                "line": 6,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction3_feature_formula_recovery_manifest.json",
+                "line": 35,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction3_feature_formula_recovery_manifest.json",
+                "line": 48,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": \"FORMULA_EVIDENCE_FOUND\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_recovery_manifest.json",
+                "line": 6,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a_feature_recovery_manifest.json",
+                "line": 46,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_manifest.json",
+                "line": 3,
+                "matched_terms": "cultural_similarity",
+                "content": "\"purpose\": \"Recover original executable feature-generation implementation for cultural_similarity and content_similarity.\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_manifest.json",
+                "line": 7,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_manifest.json",
+                "line": 12,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a1_manifest.json",
+                "line": 50,
+                "matched_terms": "cultural_similarity",
+                "content": "\"feature\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_manifest.json",
+                "line": 3,
+                "matched_terms": "cultural_similarity",
+                "content": "\"purpose\": \"Forensic reconstruction of historical cultural_similarity and content_similarity from preserved H2 feature artefacts.\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a2_manifest.json",
+                "line": 9,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a3_manifest.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a3_manifest.json",
+                "line": 20,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": \"FORMULA_EVIDENCE_FOUND\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a4_manifest.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a4_manifest.json",
+                "line": 27,
+                "matched_terms": "cultural_similarity",
+                "content": "\"feature\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a4_manifest.json",
+                "line": 47,
+                "matched_terms": "0.27",
+                "content": "\"timestamp_utc\": \"2026-08-28T23:28:30.275313\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a5_manifest.json",
+                "line": 3,
+                "matched_terms": "cultural_similarity",
+                "content": "\"purpose\": \"Numerical reproduction audit of preserved historical cultural_similarity and content_similarity values.\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a5_manifest.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a5_manifest.json",
+                "line": 10,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a5_manifest.json",
+                "line": 49,
+                "matched_terms": "cultural_similarity",
+                "content": "\"feature\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a5_manifest.json",
+                "line": 76,
+                "matched_terms": "0.63",
+                "content": "\"within_1e-2\": 0.6393485714285714"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a6_manifest.json",
+                "line": 3,
+                "matched_terms": "cultural_similarity",
+                "content": "\"purpose\": \"Deep recovery of the preserved operands and computational sequence underlying cultural_similarity and content_similarity.\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a6_manifest.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a6_manifest.json",
+                "line": 30,
+                "matched_terms": "cultural_similarity",
+                "content": "\"feature\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h17_correction4a6_manifest.json",
+                "line": 52,
+                "matched_terms": "cultural_similarity",
+                "content": "\"feature\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h18_product_level_validation_manifest.json",
+                "line": 6,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h18_product_level_validation_manifest.json",
+                "line": 23,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_feature_reconstruction_manifest.json",
+                "line": 21,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_correction2_upstream_feature_recovery_manifest.json",
+                "line": 22,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_2_user_product_similarity_manifest.json",
+                "line": 9,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m2_content_representation_source_locator.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m2_content_representation_source_locator.json",
+                "line": 398,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m2_content_representation_source_locator.json",
+                "line": 417,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m2_content_representation_source_locator.json",
+                "line": 514,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m2_content_representation_source_locator.json",
+                "line": 520,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m2_content_representation_source_locator.json",
+                "line": 977,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m2_content_representation_source_locator.json",
+                "line": 999,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_0_executable_scoring_architecture_audit.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_0_executable_scoring_architecture_audit.json",
+                "line": 23,
+                "matched_terms": "cultural_similarity",
+                "content": "\"feature\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_0_executable_scoring_architecture_audit.json",
+                "line": 115,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_0_executable_scoring_architecture_audit.json",
+                "line": 199,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": {"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 5,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 29,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": ["
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 537,
+                "matched_terms": "0.10",
+                "content": "\"std\": 0.10996794254665417"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 587,
+                "matched_terms": "0.10",
+                "content": "\"std\": 0.10996794254665417"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 690,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 709,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 730,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 751,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 778,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_m3_1_historical_h9_feature_value_provenance_audit.json",
+                "line": 789,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_3_hybrid_configuration.json",
+                "line": 17,
+                "matched_terms": "cultural_similarity",
+                "content": "\"column\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_3_hybrid_configuration.json",
+                "line": 30,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": {"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_4_configuration.json",
+                "line": 13,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.5"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_4_configuration.json",
+                "line": 18,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.4"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_4_configuration.json",
+                "line": 23,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.6"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_4_configuration.json",
+                "line": 28,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.334"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_4_configuration.json",
+                "line": 32,
+                "matched_terms": "cultural_similarity",
+                "content": "\"baseline_formula\": \"0.30*content_similarity + 0.20*knn_collaborative_score + 0.50*cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_4_1_evaluation_configuration.json",
+                "line": 6,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.6,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_4_2_comparison_configuration.json",
+                "line": 11,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.6,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_h17_5_backup.py",
+                "line": 67,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT = 0.60"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_h17_5_backup.py",
+                "line": 918,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_h17_5_backup.py",
+                "line": 968,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_h17_5_backup.py",
+                "line": 1291,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{recommendations['cultural_similarity'].mean():.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_h17_5_backup.py",
+                "line": 1354,
+                "matched_terms": "cultural_weight",
+                "content": "\"Cultural\": CULTURAL_WEIGHT,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_h17_5_backup.py",
+                "line": 1436,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{row['cultural_similarity']:.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_h17_5_backup.py",
+                "line": 1474,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_ui_option_fix.py",
+                "line": 67,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT = 0.60"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_ui_option_fix.py",
+                "line": 918,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_ui_option_fix.py",
+                "line": 968,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_ui_option_fix.py",
+                "line": 1291,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{recommendations['cultural_similarity'].mean():.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_ui_option_fix.py",
+                "line": 1354,
+                "matched_terms": "cultural_weight",
+                "content": "\"Cultural\": CULTURAL_WEIGHT,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_ui_option_fix.py",
+                "line": 1436,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{row['cultural_similarity']:.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_ui_option_fix.py",
+                "line": 1474,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_controlled_participant_vocab.py",
+                "line": 67,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT = 0.60"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_controlled_participant_vocab.py",
+                "line": 993,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_controlled_participant_vocab.py",
+                "line": 1043,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_controlled_participant_vocab.py",
+                "line": 1356,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{recommendations['cultural_similarity'].mean():.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_controlled_participant_vocab.py",
+                "line": 1419,
+                "matched_terms": "cultural_weight",
+                "content": "\"Cultural\": CULTURAL_WEIGHT,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_controlled_participant_vocab.py",
+                "line": 1501,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{row['cultural_similarity']:.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_controlled_participant_vocab.py",
+                "line": 1539,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_summary_fix.py",
+                "line": 67,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT = 0.60"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_summary_fix.py",
+                "line": 993,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_summary_fix.py",
+                "line": 1043,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_summary_fix.py",
+                "line": 1420,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{recommendations['cultural_similarity'].mean():.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_summary_fix.py",
+                "line": 1483,
+                "matched_terms": "cultural_weight",
+                "content": "\"Cultural\": CULTURAL_WEIGHT,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_summary_fix.py",
+                "line": 1565,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{row['cultural_similarity']:.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app_before_summary_fix.py",
+                "line": 1603,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app.py",
+                "line": 67,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT = 0.60"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app.py",
+                "line": 993,
+                "matched_terms": "cultural_weight",
+                "content": "CULTURAL_WEIGHT"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app.py",
+                "line": 1043,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app.py",
+                "line": 1419,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{recommendations['cultural_similarity'].mean():.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app.py",
+                "line": 1482,
+                "matched_terms": "cultural_weight",
+                "content": "\"Cultural\": CULTURAL_WEIGHT,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app.py",
+                "line": 1560,
+                "matched_terms": "cultural_similarity",
+                "content": "f\"{row['cultural_similarity']:.3f}\""
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/app.py",
+                "line": 1598,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\""
+            },
+            {
+                "file": "Saved_Progress/product_knn_model/configuration.json",
+                "line": 5,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.4,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/hybrid_configuration.json",
+                "line": 17,
+                "matched_terms": "cultural_similarity",
+                "content": "\"column\": \"cultural_similarity\","
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/hybrid_configuration.json",
+                "line": 30,
+                "matched_terms": "cultural_similarity",
+                "content": "\"cultural_similarity\": {"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/h17_3_configuration.json",
+                "line": 7,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.6,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/h17_6_dynamic_engine_configuration.json",
+                "line": 9,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.6,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/h17_6_dynamic_engine_configuration.json",
+                "line": 37,
+                "matched_terms": "0.27",
+                "content": "\"regression_mean_top10_jaccard\": 0.2789493530205604,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/h17_6_step3b_aligned_configuration.json",
+                "line": 6,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.6,"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/h17_6_step4_streamlit_configuration.json",
+                "line": 8,
+                "matched_terms": "cultural_weight",
+                "content": "\"cultural_weight\": 0.6,"
+            }
+        ]
+    },
+    "cell_5_parquet_verification": {
+        "total_parquet_files": 78,
+        "datasets": [
+            {
+                "file": "Data/processed_data/arts_clean.parquet",
+                "rows": 50000,
+                "columns": 389,
+                "row_groups": 1,
+                "size_MB": 8.004,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Data/processed_data/clothing_clean.parquet",
+                "rows": 60000,
+                "columns": 62,
+                "row_groups": 1,
+                "size_MB": 8.011,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Data/processed_data/grocery_clean.parquet",
+                "rows": 80000,
+                "columns": 159,
+                "row_groups": 1,
+                "size_MB": 10.91,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/50k_cultural_enrichment_pool.parquet",
+                "rows": 50000,
+                "columns": 17,
+                "row_groups": 1,
+                "size_MB": 50.502,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h18_product_level_catalogue.parquet",
+                "rows": 122557,
+                "columns": 22,
+                "row_groups": 1,
+                "size_MB": 1.526,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h19_reconstructed_product_catalogue.parquet",
+                "rows": 122557,
+                "columns": 22,
+                "row_groups": 1,
+                "size_MB": 1.488,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_2_user_product_similarity.parquet",
+                "rows": 1225570,
+                "columns": 17,
+                "row_groups": 2,
+                "size_MB": 11.913,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_h20_raw_product_representation.parquet",
+                "rows": 122557,
+                "columns": 23,
+                "row_groups": 1,
+                "size_MB": 1.311,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_2_4_final_evidence_aware_recommendations.parquet",
+                "rows": 1225570,
+                "columns": 19,
+                "row_groups": 2,
+                "size_MB": 11.622,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_2_6_50k_user_product_similarity.parquet",
+                "rows": 500000,
+                "columns": 8,
+                "row_groups": 1,
+                "size_MB": 2.613,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_2_current_prototype_recommendations.parquet",
+                "rows": 1225570,
+                "columns": 20,
+                "row_groups": 2,
+                "size_MB": 15.303,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_1_content_based_user_product_scores.parquet",
+                "rows": 500000,
+                "columns": 7,
+                "row_groups": 1,
+                "size_MB": 764.489,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_2_knn_user_product_scores.parquet",
+                "rows": 500000,
+                "columns": 4,
+                "row_groups": 1,
+                "size_MB": 2.867,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_3_hybrid_recommendation_scores.parquet",
+                "rows": 500000,
+                "columns": 15,
+                "row_groups": 1,
+                "size_MB": 17.198,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_3_4_score_fusion_sensitivity.parquet",
+                "rows": 500000,
+                "columns": 18,
+                "row_groups": 1,
+                "size_MB": 26.364,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_4_1_offline_evaluation_scores.parquet",
+                "rows": 500000,
+                "columns": 9,
+                "row_groups": 1,
+                "size_MB": 7.72,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/phase_m4_4_2_baseline_proposed_scores.parquet",
+                "rows": 500000,
+                "columns": 9,
+                "row_groups": 1,
+                "size_MB": 12.782,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_App/prototype_product_catalogue.parquet",
+                "rows": 122557,
+                "columns": 27,
+                "row_groups": 1,
+                "size_MB": 1.438,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/data/deployment_product_metadata.parquet",
+                "rows": 50000,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 27.829,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/data/dynamic_product_metadata.parquet",
+                "rows": 50000,
+                "columns": 12,
+                "row_groups": 1,
+                "size_MB": 73.787,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/data/recommendation_features_50k.parquet",
+                "rows": 50000,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 257.551,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/content_based_scores.parquet",
+                "rows": 500000,
+                "columns": 7,
+                "row_groups": 1,
+                "size_MB": 764.489,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/cultural_affinity_scores.parquet",
+                "rows": 500000,
+                "columns": 8,
+                "row_groups": 1,
+                "size_MB": 2.613,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/hybrid_recommendation_scores.parquet",
+                "rows": 500000,
+                "columns": 15,
+                "row_groups": 1,
+                "size_MB": 17.198,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/H17_Streamlit_Prototype/models/knn_scores.parquet",
+                "rows": 500000,
+                "columns": 4,
+                "row_groups": 1,
+                "size_MB": 2.867,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/baseline_hybrid_recommendations_50k.parquet",
+                "rows": 100,
+                "columns": 20,
+                "row_groups": 1,
+                "size_MB": 0.043,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/batch_1_ontology.parquet",
+                "rows": 50,
+                "columns": 4,
+                "row_groups": 1,
+                "size_MB": 0.007,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/batch_2_results.parquet",
+                "rows": 10,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 0.014,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/clothing_candidates_stage6.parquet",
+                "rows": 84,
+                "columns": 69,
+                "row_groups": 1,
+                "size_MB": 0.219,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/clothing_cultural_candidates.parquet",
+                "rows": 84,
+                "columns": 69,
+                "row_groups": 1,
+                "size_MB": 0.219,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/clothing_cultural_master_final.parquet",
+                "rows": 21,
+                "columns": 40,
+                "row_groups": 1,
+                "size_MB": 0.053,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/clothing_high_medium_evidence_pool.parquet",
+                "rows": 290615,
+                "columns": 15,
+                "row_groups": 1,
+                "size_MB": 243.455,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/combined_high_medium_cultural_pool.parquet",
+                "rows": 484269,
+                "columns": 28,
+                "row_groups": 1,
+                "size_MB": 372.493,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/cultural_recommendation_features_50k.parquet",
+                "rows": 50000,
+                "columns": 60,
+                "row_groups": 1,
+                "size_MB": 97.479,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/cultural_recommendation_features_50k_calibrated.parquet",
+                "rows": 50000,
+                "columns": 83,
+                "row_groups": 1,
+                "size_MB": 97.763,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/grocery_high_medium_candidates.parquet",
+                "rows": 76376,
+                "columns": 22,
+                "row_groups": 1,
+                "size_MB": 108.789,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/grocery_high_medium_evidence_pool.parquet",
+                "rows": 193654,
+                "columns": 15,
+                "row_groups": 1,
+                "size_MB": 134.919,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/grocery_ontology_input_2106.parquet",
+                "rows": 2106,
+                "columns": 7,
+                "row_groups": 1,
+                "size_MB": 1.415,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ml_test_50k_experiment.parquet",
+                "rows": 7500,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 40.084,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ml_test_7500.parquet",
+                "rows": 7500,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 40.084,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ml_train_35000.parquet",
+                "rows": 35000,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 185.746,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ml_train_50k_experiment.parquet",
+                "rows": 35000,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 185.746,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ml_validation_50k_experiment.parquet",
+                "rows": 7500,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 39.977,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ml_validation_7500.parquet",
+                "rows": 7500,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 39.977,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k.parquet",
+                "rows": 50000,
+                "columns": 34,
+                "row_groups": 1,
+                "size_MB": 69.078,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k_api_retry.parquet",
+                "rows": 50000,
+                "columns": 34,
+                "row_groups": 1,
+                "size_MB": 69.078,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k_b3_normalization_audit.parquet",
+                "rows": 50000,
+                "columns": 49,
+                "row_groups": 1,
+                "size_MB": 74.962,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k_corrected.parquet",
+                "rows": 50000,
+                "columns": 34,
+                "row_groups": 1,
+                "size_MB": 69.158,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k_evidence_repaired.parquet",
+                "rows": 50000,
+                "columns": 36,
+                "row_groups": 1,
+                "size_MB": 69.144,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k_evidence_repaired_v2.parquet",
+                "rows": 50000,
+                "columns": 37,
+                "row_groups": 1,
+                "size_MB": 69.158,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k_evidence_repaired_v3.parquet",
+                "rows": 50000,
+                "columns": 37,
+                "row_groups": 1,
+                "size_MB": 69.158,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_50k_progress.parquet",
+                "rows": 50000,
+                "columns": 34,
+                "row_groups": 1,
+                "size_MB": 69.078,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_pilot_10.parquet",
+                "rows": 10,
+                "columns": 31,
+                "row_groups": 1,
+                "size_MB": 0.054,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_luna_pilot_500.parquet",
+                "rows": 500,
+                "columns": 31,
+                "row_groups": 1,
+                "size_MB": 0.712,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/ontology_enrichment_pilot_500.parquet",
+                "rows": 500,
+                "columns": 17,
+                "row_groups": 1,
+                "size_MB": 0.547,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h14_independent_observed_preference_target.parquet",
+                "rows": 80000,
+                "columns": 5,
+                "row_groups": 1,
+                "size_MB": 1.681,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h2_ml_training_data.parquet",
+                "rows": 350000,
+                "columns": 19,
+                "row_groups": 1,
+                "size_MB": 10.528,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h2_ml_validation_data.parquet",
+                "rows": 75000,
+                "columns": 19,
+                "row_groups": 1,
+                "size_MB": 2.216,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_knn_cultural_training_components.parquet",
+                "rows": 350000,
+                "columns": 9,
+                "row_groups": 1,
+                "size_MB": 8.703,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_knn_cultural_validation_components.parquet",
+                "rows": 75000,
+                "columns": 9,
+                "row_groups": 1,
+                "size_MB": 2.456,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_training_components.parquet",
+                "rows": 350000,
+                "columns": 6,
+                "row_groups": 1,
+                "size_MB": 8.422,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h5_validation_components.parquet",
+                "rows": 75000,
+                "columns": 6,
+                "row_groups": 1,
+                "size_MB": 1.878,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h6_hybrid_training_components.parquet",
+                "rows": 350000,
+                "columns": 7,
+                "row_groups": 1,
+                "size_MB": 7.469,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/phase_h6_hybrid_validation_components.parquet",
+                "rows": 75000,
+                "columns": 7,
+                "row_groups": 1,
+                "size_MB": 2.304,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/product_knn_model/frozen_cultural_knn_v1_train_index.parquet",
+                "rows": 35000,
+                "columns": 2,
+                "row_groups": 1,
+                "size_MB": 2.728,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/product_knn_model/test_sample_recommendations.parquet",
+                "rows": 500,
+                "columns": 13,
+                "row_groups": 1,
+                "size_MB": 0.074,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/product_knn_model/train_product_index.parquet",
+                "rows": 35000,
+                "columns": 2,
+                "row_groups": 1,
+                "size_MB": 2.728,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/recommendation_features_50k.parquet",
+                "rows": 50000,
+                "columns": 106,
+                "row_groups": 1,
+                "size_MB": 257.551,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Saved_Progress/validated_ontology_100_products_FINAL.parquet",
+                "rows": 100,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 0.033,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/eligible_training_catalogue.parquet",
+                "rows": 25958,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 5.69,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/GitHub_Upload_Ready/eligible_training_catalogue.parquet",
+                "rows": 25958,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 5.69,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/Streamlit_Cloud_Deploy/eligible_training_catalogue.parquet",
+                "rows": 25958,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 5.69,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "Streamlit_Cultural_Recommendation_Prototype/eligible_training_catalogue.parquet",
+                "rows": 25958,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 5.69,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "enriched_data/arts_enriched_final.parquet",
+                "rows": 50000,
+                "columns": 394,
+                "row_groups": 1,
+                "size_MB": 8.007,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "enriched_data/clothing_cultural_master.parquet",
+                "rows": 21,
+                "columns": 40,
+                "row_groups": 1,
+                "size_MB": 0.053,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "enriched_data/clothing_enriched_final.parquet",
+                "rows": 60000,
+                "columns": 67,
+                "row_groups": 1,
+                "size_MB": 8.014,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "enriched_data/grocery_enriched_final.parquet",
+                "rows": 80000,
+                "columns": 164,
+                "row_groups": 1,
+                "size_MB": 10.915,
+                "status": "SUCCESS"
+            },
+            {
+                "file": "final_ontology_dataset_200.parquet",
+                "rows": 200,
+                "columns": 10,
+                "row_groups": 1,
+                "size_MB": 0.048,
+                "status": "SUCCESS"
+            }
+        ],
+        "deployment_catalogue": {
+            "path": "/content/drive/MyDrive/Cultural Recommendation Project/Streamlit_Cultural_Recommendation_Prototype/Participant_Cloud_Test_Deployment_20261128/eligible_training_catalogue.parquet",
+            "exists": true,
+            "rows": 25958,
+            "columns": 10,
+            "column_names": [
+                "parent_asin",
+                "title",
+                "main_category",
+                "country_of_origin_clean",
+                "cultural_region_clean",
+                "ethnic_group_clean",
+                "cultural_category_clean",
+                "traditional_significance_v3",
+                "festival_relevance_v3",
+                "element"
+            ]
+        }
+    }
+}

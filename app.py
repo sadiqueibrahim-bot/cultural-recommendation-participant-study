@@ -397,13 +397,12 @@ if selected_page == "Cultural Product Discovery":
             "platform may process technical information under its own policies."
         )
 
-        st.markdown("### Feedback storage in this test version")
-        st.warning(
-            "Feedback in this version is held in the app session and is not "
-            "sent to a permanent central research database. It may be lost "
-            "when the session ends. This version is for testing the consent "
-            "and app workflow; it is not yet configured for reliable "
-            "participant-data collection."
+        st.markdown("### Feedback storage")
+        st.info(
+            "Your feedback is securely submitted to our central research "
+            "database hosted on Supabase. All feedback collected is strictly "
+            "for research purposes, specifically to evaluate the performance, "
+            "relevance and cultural effectiveness of the recommendation model."
         )
 
         st.markdown("### Consent")
@@ -435,6 +434,7 @@ if selected_page == "Cultural Product Discovery":
 
 if selected_page == "Cultural Product Discovery":
     import pandas as pd
+    import uuid
     from datetime import datetime, timezone
 
     st.title("Cultural Product Discovery")
@@ -630,6 +630,35 @@ if selected_page == "Cultural Product Discovery":
         key="participant_preferred_categories",
     )
 
+    # Identify each distinct participant query configuration.
+    # Streamlit reruns retain the ID while the configuration remains unchanged.
+    participant_query_signature = (
+        participant_search.strip(),
+        str(selected_id),
+        tuple(sorted(participant_regions)),
+        tuple(sorted(participant_categories)),
+    )
+
+    if (
+        st.session_state.get("participant_query_signature")
+        != participant_query_signature
+    ):
+        st.session_state["participant_query_signature"] = (
+            participant_query_signature
+        )
+        st.session_state["participant_query_id"] = str(uuid.uuid4())
+        st.session_state["participant_query_started_at_utc"] = (
+            datetime.now(timezone.utc).isoformat()
+        )
+
+    participant_query_id = st.session_state["participant_query_id"]
+    participant_query_started_at = (
+        st.session_state["participant_query_started_at_utc"]
+    )
+
+    if "participant_submitted_query_ids" not in st.session_state:
+        st.session_state["participant_submitted_query_ids"] = []
+
     st.divider()
     st.markdown("### Baseline recommendations")
     st.caption("Recommendations based on cultural and title similarity.")
@@ -672,8 +701,8 @@ if selected_page == "Cultural Product Discovery":
                     )
 
                     relevance_key = (
-                        f"participant_relevance_baseline_{selected_id}_"
-                        f"{str(item['parent_asin'])}"
+                        f"participant_relevance_baseline_{participant_query_id}_"
+                        f"{selected_id}_{str(item['parent_asin'])}"
                     )
 
                     st.radio(
@@ -746,8 +775,8 @@ if selected_page == "Cultural Product Discovery":
                     )
 
                     relevance_key = (
-                        f"participant_relevance_cultural_{selected_id}_"
-                        f"{str(item['parent_asin'])}"
+                        f"participant_relevance_cultural_{participant_query_id}_"
+                        f"{selected_id}_{str(item['parent_asin'])}"
                     )
 
                     st.radio(
@@ -776,8 +805,6 @@ if selected_page == "Cultural Product Discovery":
         "Cultural metadata is provisional and reference-based. "
         "It does not verify a product's origin or cultural authenticity."
     )
-
-    import uuid
 
     st.divider()
     st.markdown("### Participant feedback")
@@ -812,10 +839,23 @@ if selected_page == "Cultural Product Discovery":
             max_chars=1500,
         )
 
-        feedback_submitted = st.form_submit_button("Submit feedback")
+        query_already_submitted = (
+            participant_query_id
+            in st.session_state["participant_submitted_query_ids"]
+        )
+
+        feedback_submitted = st.form_submit_button(
+            "Feedback already submitted" if query_already_submitted
+            else "Submit feedback",
+            disabled=query_already_submitted,
+        )
 
     if feedback_submitted:
-        if not st.session_state.get("participant_consent_given", False):
+        if participant_query_id in st.session_state[
+            "participant_submitted_query_ids"
+        ]:
+            st.info("Feedback for this query has already been submitted.")
+        elif not st.session_state.get("participant_consent_given", False):
             st.error("Consent has not been confirmed. Feedback was not submitted.")
         else:
             submitted_at = datetime.now(timezone.utc).isoformat()
@@ -826,8 +866,17 @@ if selected_page == "Cultural Product Discovery":
                 "record_type": "overall_feedback",
                 "submitted_at_utc": submitted_at,
                 "participant_id": participant_id,
+                "query_id": participant_query_id,
+                "query_started_at_utc": participant_query_started_at,
                 "query_product_id": str(selected_id),
                 "selected_product_title": str(participant_product["title"]),
+                "search_term": participant_search.strip(),
+                "preferred_regions": list(participant_regions),
+                "preferred_categories": list(participant_categories),
+                "recommendation_counts": {
+                    "Baseline (70/30)": int(len(participant_baseline)),
+                    "Hybrid_10pct_family (63/27/10)": int(len(participant_cultural)),
+                },
                 "recommendation_usefulness": int(usefulness),
                 "cultural_relevance": int(cultural_relevance),
                 "comment": feedback_comment.strip(),
@@ -836,9 +885,13 @@ if selected_page == "Cultural Product Discovery":
             # Preserve the existing individual product-rating fields.
             product_judgements = []
 
-            for model_name, recommendation_frame in [
-                ("Baseline", participant_baseline),
-                ("Cultural", participant_cultural),
+            for model_name, rating_key_prefix, recommendation_frame in [
+                ("Baseline (70/30)", "baseline", participant_baseline),
+                (
+                    "Hybrid_10pct_family (63/27/10)",
+                    "cultural",
+                    participant_cultural,
+                ),
             ]:
                 for rank_position, (_, recommended_item) in enumerate(
                     recommendation_frame.iterrows(),
@@ -847,36 +900,61 @@ if selected_page == "Cultural Product Discovery":
                     recommended_id = str(recommended_item["parent_asin"])
 
                     rating_key = (
-                        f"participant_relevance_{model_name.lower()}_"
-                        f"{selected_id}_{recommended_id}"
+                        f"participant_relevance_{rating_key_prefix}_"
+                        f"{participant_query_id}_{selected_id}_{recommended_id}"
                     )
 
                     relevance_rating = st.session_state.get(rating_key)
-
-                    if relevance_rating is None:
-                        continue
 
                     product_judgements.append(
                         {
                             "record_type": "product_judgement",
                             "submitted_at_utc": submitted_at,
                             "participant_id": participant_id,
+                            "query_id": participant_query_id,
+                            "query_started_at_utc": participant_query_started_at,
                             "query_product_id": str(selected_id),
                             "query_product_title": str(participant_product["title"]),
+                            "search_term": participant_search.strip(),
+                            "preferred_regions": list(participant_regions),
+                            "preferred_categories": list(participant_categories),
                             "recommendation_model": model_name,
                             "recommended_product_id": recommended_id,
                             "recommended_product_title": str(
                                 recommended_item.get("title", "")
                             ),
                             "rank_position": int(rank_position),
-                            "relevance_rating": int(relevance_rating),
-                            "recommendation_usefulness": "",
-                            "cultural_relevance": "",
-                            "comment": "",
+                            "relevance_rating": (
+                                int(relevance_rating)
+                                if relevance_rating is not None
+                                else None
+                            ),
+                            "rating_status": (
+                                "rated"
+                                if relevance_rating is not None
+                                else "unrated"
+                            ),
+                            "recommendation_usefulness": None,
+                            "cultural_relevance": None,
+                            "comment": None,
                         }
                     )
 
             feedback_payload = {
+                "query_metadata": {
+                    "query_id": participant_query_id,
+                    "query_started_at_utc": participant_query_started_at,
+                    "search_term": participant_search.strip(),
+                    "query_product_id": str(selected_id),
+                    "preferred_regions": list(participant_regions),
+                    "preferred_categories": list(participant_categories),
+                    "recommendation_counts": {
+                        "Baseline (70/30)": int(len(participant_baseline)),
+                        "Hybrid_10pct_family (63/27/10)": int(
+                            len(participant_cultural)
+                        ),
+                    },
+                },
                 "overall_feedback": overall_feedback,
                 "product_judgements": product_judgements,
             }
@@ -897,9 +975,14 @@ if selected_page == "Cultural Product Discovery":
                         "session_id": session_id,
                         "feedback_data": feedback_payload,
                         "consent_given": True,
-                        "consent_version": "participant-information-v1",
+                        "consent_version": "participant-information-v2",
                     }
                 ).execute()
+
+                # Mark this query submitted only after database insertion succeeds.
+                st.session_state["participant_submitted_query_ids"].append(
+                    participant_query_id
+                )
 
                 # Keep a session CSV copy only after database insertion succeeds.
                 st.session_state["participant_feedback_records"].append(
